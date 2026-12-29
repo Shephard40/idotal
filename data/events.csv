@@ -1,0 +1,25 @@
+id,when_utc,currency,event,impact,forecast,previous,url
+2026-12-22-AUD-0,2026-12-22T00:30Z,AUD,Reserve Bank of Australia minutes,Medium,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-22-GBP-1,2026-12-22T07:00Z,GBP,"UK GDP, Q3 final",High,,0.7%,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-22-USD-2,2026-12-22T15:00Z,USD,US consumer confidence,Medium,101.6,103.3,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-USD-3,2026-12-23T13:30Z,USD,"US core PCE inflation, monthly",High,0.2%,0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-USD-4,2026-12-23T13:30Z,USD,"US GDP, Q3 final",High,4.3%,4.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-CAD-5,2026-12-23T13:30Z,CAD,"Canada GDP, monthly",High,0.2%,-0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-24-JPY-6,2026-12-24T01:05Z,JPY,Bank of Japan Governor Ueda speaks,High,,,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-24-JPY-7,2026-12-24T23:30Z,JPY,Tokyo core CPI inflation,Medium,3.2%,2.9%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-25-ALL-8,2026-12-25,ALL,Christmas Day: markets closed or barely trading,Holiday,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-28-GBP-9,2026-12-28,GBP,UK bank holiday: thin trading,Holiday,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2026-12-30-USD-10,2026-12-30T19:00Z,USD,Fed meeting minutes,High,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2027-01-01-ALL-11,2027-01-01,ALL,New Year’s Day: markets closed or barely trading,Holiday,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2027-01-05-USD-12,2027-01-05T15:00Z,USD,US job openings,Medium,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-08-USD-13,2027-01-08T13:30Z,USD,US jobs report,High,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-13-USD-14,2027-01-13T13:30Z,USD,US CPI inflation,High,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-14-USD-15,2027-01-14T13:30Z,USD,US producer prices,Medium,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-20-GBP-16,2027-01-20T07:00Z,GBP,UK CPI inflation,High,,,https://forexfundamentals.com/economic-calendar/uk-cpi/2027-01-20
+2027-01-22-JPY-17,2027-01-22,JPY,"Bank of Japan rate decision, no fixed time (early morning UK)",High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-01-27-CAD-18,2027-01-27T14:45Z,CAD,Bank of Canada rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-01-27-USD-19,2027-01-27T19:00Z,USD,Fed rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-04-GBP-20,2027-02-04T12:00Z,GBP,Bank of England rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-04-EUR-21,2027-02-04T13:15Z,EUR,ECB rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-09-AUD-22,2027-02-09T03:30Z,AUD,Reserve Bank of Australia rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-10-NZD-23,2027-02-10T01:00Z,NZD,Reserve Bank of New Zealand rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027

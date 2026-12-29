@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>IDOTAL | Forex Market Intelligence</title>
+<meta name="claude:search" content="IDOTAL website, a forex market intelligence tracker in navy and teal. Pick one of ten currency pairs or gold to see its market bias, what analysts, funds and retail traders are doing, crowding warnings and an economic calendar, with the method and sources explained.">
+<meta name="description" content="Analyst views, institutional positioning, retail sentiment and economic news, brought together for clearer market context.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1E3A">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<!--site--><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IDOTAL">
+<link rel="canonical" href="https://shephard40.github.io/idotal/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://shephard40.github.io/idotal/">
+<meta property="og:title" content="IDOTAL | Forex Market Intelligence"><meta property="og:description" content="Analyst views, institutional positioning, retail sentiment and economic news, brought together for clearer market context.">
+<meta property="og:image" content="https://shephard40.github.io/idotal/icons/share.png"><meta name="twitter:card" content="summary_large_image"><!--/site-->
+</head>
+<body>
+<header class="fx-shell st-shell" id="top"><div class="fx-wrap">
+<div class="st-bar"><svg xmlns="http://www.w3.org/2000/svg" class="fx-logo" viewBox="48 34 756 166" role="img" aria-label="IDOTAL, Forex Market Intelligence">
+<g transform="translate(20,28) scale(0.98)">
+<path d="M47 27 H119 C167 27 198 56 198 95 C198 134 167 163 119 163 H47" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#22C55E"><rect x="75" y="104" width="19" height="35" rx="3"/><rect x="109" y="80" width="19" height="59" rx="3"/><rect x="143" y="55" width="19" height="84" rx="3"/></g>
+<path d="M62 145 C91 140 119 117 160 82" fill="none" stroke="#00D4B3" stroke-width="13" stroke-linecap="round"/><path d="M143 75 L177 68 L169 103 Z" fill="#00D4B3"/>
+</g>
+<text x="265" y="131" font-family="Montserrat, Inter, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-3"><tspan fill="#FFFFFF">IDO</tspan><tspan fill="#00D4B3">TAL</tspan></text>
+<text x="270" y="184" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="5" fill="#C7D5E5">FOREX MARKET INTELLIGENCE</text>
+</svg><div class="st-btns"><a class="st-btn main st-install" href="#phone">Add to your phone</a><button class="st-btn st-share" type="button" hidden>Share</button></div></div>
+<h1 class="fx-title">Understand the Bias. See the Bigger Picture.</h1>
+<p class="fx-lede">Analyst views, institutional positioning, retail sentiment and economic news, brought together for clearer market context.</p>
+<p class="fx-cap" data-draw="fresh"></p>
+<div class="fx-hero" id="pair-now">
+<div>
+<label for="hero-pair">Currency pair</label>
+<select class="fx-pairsel" id="hero-pair" data-draw="hero-select"></select>
+<div class="fx-biasword flat" data-draw="hero-bias">—</div>
+<p class="fx-cap" data-draw="hero-why"></p>
+<p class="fx-next" data-draw="hero-next"></p>
+</div>
+<div data-draw="hero-sources"></div>
+</div>
+<div class="st-hero-btns"><a class="st-btn main st-install" href="#phone">Add to your phone</a><button class="st-btn st-share" type="button" hidden>Share</button></div>
+</div></header>
+<nav class="fx-nav" aria-label="Sections"><div class="fx-wrap"><a href="#overall">Market Bias</a><a href="#timing">News</a><a href="#overview">Analysts</a><a href="#trigger">Trigger</a><a href="#positioning">Institutions</a><a href="#crowding">Crowding</a><a href="#pair-detail">Pair detail</a><a href="#events">Calendar</a><a href="#how">How it works</a><a href="#phone">Add to phone</a></div></nav>
+<main class="fx">
+  
+
+  <section class="fx-sec" id="overall">
+    <h2>Market Bias</h2>
+    <p class="fx-cap">The analyst, fund and retail signals added up for each pair. News times are not included, so check those below. It is a summary of the signals, not advice to trade. Tested on past prices, the fund signals were right only about half the time. The full bias has not been tested yet, because its history is still being collected.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview">
+        <thead><tr><th>Pair</th><th>Overall</th><th>Why</th></tr></thead>
+        <tbody data-draw="overall-body"></tbody>
+      </table>
+    </div>
+    <p class="fx-note"><a href="#how">How the bias is worked out</a></p>
+  </section>
+
+  <section class="fx-sec" id="timing">
+    <h2>News Intelligence and market hours</h2>
+    <p class="fx-cap"><b data-draw="now-line">—</b></p>
+    <div class="fx-sess" data-draw="sessions"></div>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview">
+        <thead><tr><th>Pair</th><th>Right now</th><th>Next big news</th></tr></thead>
+        <tbody data-draw="timing-body"></tbody>
+      </table>
+    </div>
+    <p class="fx-note">Hold off means big news for that pair is due within an hour or came out in the last 30 minutes. News soon means within four hours. Busy hours usually bring tighter spreads and bigger moves, but they say nothing about direction.</p>
+  </section>
+
+  <section class="fx-sec" id="overview">
+    <h2>Analyst Intelligence</h2>
+    <p class="fx-cap">Analysts lean bearish on <b data-draw="n-bear">—</b> of <b data-draw="n-pairs">—</b> pairs and bullish on <b data-draw="n-bull">—</b>. Published views from <span data-draw="views-range">—</span>. Tap a pair to see what each analyst says.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview">
+        <thead>
+          <tr>
+            <th>Pair</th>
+            <th>Lean</th>
+            <th>Bias</th>
+            <th class="num">Bear</th>
+            <th class="num">Neutral</th>
+            <th class="num">Bull</th>
+          </tr>
+        </thead>
+        <tbody data-draw="overview-body"></tbody>
+      </table>
+    </div>
+    <p class="fx-note">Bias is the share of all analysts, neutral ones included, on the bigger side of buy or sell. None means buyers and sellers are level. It shows how far analysts agree, not the chance of a trade working. Figures under 50% are greyed out.</p>
+  </section>
+
+  <section class="fx-sec" id="trigger">
+    <h2>Turnaround trigger</h2>
+    <p class="fx-cap">Turns green when three things line up: hedge funds are crowded on one side, their latest report shows them starting to cut, and the analyst bias points the other way. Fund data is as of <b data-draw="trig-asof">—</b>.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview fx-trig">
+        <thead><tr><th>Pair</th><th>Trigger</th><th>1. Crowded</th><th>2. Cutting</th><th>3. Analysts</th></tr></thead>
+        <tbody data-draw="trig-body"></tbody>
+      </table>
+    </div>
+    <p class="fx-note">Green means worth a proper look, not a sure thing. On about two years of past prices, steps 1 and 2 were right only about half the time and lost slightly on average. Step 3 has not been tested yet, so check the chart before you act. Crowded means close to the most one-sided position in a year at some point in the last two weeks, and still on that side. Cutting means the position shrank by at least 3% of its one-year range since the previous report.</p>
+  </section>
+
+  <section class="fx-sec" id="positioning">
+    <h2>Institutional Positioning</h2>
+    <p class="fx-cap">What hedge funds and asset managers did in US currency futures between <b data-draw="pos-from">—</b> and <b data-draw="pos-to">—</b>, next to what analysts say. The US regulator publishes this twice a week, two days after the fact, so it is not live.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview fx-pos">
+        <thead>
+          <tr>
+            <th>Pair</th>
+            <th>Analysts</th>
+            <th>Hedge funds</th>
+            <th>Asset managers</th>
+            <th>Funds vs analysts</th>
+          </tr>
+        </thead>
+        <tbody data-draw="pos-body"></tbody>
+      </table>
+    </div>
+    <p class="fx-note">Buying means their net position moved in favour of the pair rising, which includes closing bets against it. Steady means a move under 1% of all open contracts. For pairs without the dollar, both currencies are compared, and Split means they moved the same way.</p>
+  </section>
+
+  <section class="fx-sec" id="crowding">
+    <h2>Crowding warnings</h2>
+    <p class="fx-cap">Pairs where hedge funds are close to their most one-sided position in a year. When a trade is this busy, a rush for the exit can move the price fast. But a <a href="https://www.fxstreet.com/analysis/does-crowded-positioning-reverse-twelve-years-of-cftc-data-on-the-major-currencies-202612072329" target="_blank" rel="noopener">12-year study</a> of four currencies found crowding did not mark turning points, so do not bet on a reversal from this alone.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-overview">
+        <thead><tr><th>Pair</th><th>Warning</th><th>What could happen</th></tr></thead>
+        <tbody data-draw="crowd-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="fx-sec" id="pair-detail">
+    <div class="fx-sec-head">
+      <h2>Pair detail</h2>
+      <select class="fx-pairsel" data-draw="pair-select" aria-label="Currency pair"></select>
+    </div>
+    <div class="fx-card" id="pair-card">
+      <div class="fx-pairname" data-draw="pick-name">—</div>
+      <p class="fx-cap">Analyst direction, views from <span data-draw="pick-range">—</span></p>
+      <div class="fx-big fx-lean" data-draw="pick-lean">—</div>
+      <p class="fx-cap">Market Bias, all signals together: <b data-draw="pick-overall">—</b></p>
+      <p class="fx-cap">Bias, as a share of all analysts: <b data-draw="pick-bias">—</b></p>
+      <p class="fx-cap">Turnaround trigger: <b data-draw="pick-trig">—</b></p>
+      <div id="retail">
+        <h3 class="fx-h3">Retail Sentiment</h3>
+        <p class="fx-cap">Retail traders: <b><span data-draw="ret-long">—</span>% buying</b>, <b><span data-draw="ret-short">—</span>% selling</b>. <span data-draw="ret-asof">—</span></p>
+        <div class="fx-split" data-draw="ret-bar"></div>
+        <p class="fx-cap">Average across several brokers, from <a href="https://fxssi.com/tools/current-ratio" target="_blank" rel="noopener">FXSSI</a>. Some traders treat a heavy tilt as a sign to look the other way. On trial for now, so it does not count towards the trigger.</p>
+      </div>
+      <div class="fx-bar" data-draw="pick-bar"></div>
+      <div class="fx-legend">
+        <span><i class="fx-dot bear"></i>Bearish <b data-draw="pick-bear">—</b></span>
+        <span><i class="fx-dot neu"></i>Neutral <b data-draw="pick-neu">—</b></span>
+        <span><i class="fx-dot bull"></i>Bullish <b data-draw="pick-bull">—</b></span>
+      </div>
+    </div>
+    <div class="fx-tablewrap fx-calls-wrap">
+      <table class="fx-table fx-calls">
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>Date</th>
+            <th>View</th>
+            <th class="num">Key level</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+        <tbody data-draw="calls-body"></tbody>
+      </table>
+    </div>
+    <div class="fx-card" id="pos-card">
+      <h3 class="fx-h3">Fund positions behind <span data-draw="pos-name">—</span></h3>
+      <p class="fx-cap">Net futures contracts: bets on the currency (or gold) rising, minus bets on it falling. The last two columns show the change since the previous report and over about a week. For gold, hedge funds means the regulator’s “managed money” group. Asset manager history starts on 24 November 2026.</p>
+      <div class="fx-legend"><span><i class="fx-dot hf"></i>Hedge funds</span><span><i class="fx-dot am"></i>Asset managers</span></div>
+      <p class="fx-cap"><b>How to read it:</b> above the zero line, that group is betting the currency goes up (BUY). Below zero, they are betting it goes down (SELL). Crossing the line means they have changed sides.</p>
+      <div class="fx-sides" data-draw="side-list"></div>
+      <div class="fx-pairside" data-draw="side-pair"></div>
+      <p class="fx-cap">BUY and SELL here describe what the funds are doing, not what you should do.</p>
+      <div class="fx-charts" data-draw="pos-charts"></div>
+      <div class="fx-gauges" data-draw="crowd-gauge"></div>
+      <div class="fx-scroll">
+        <table class="fx-table fx-legs">
+          <thead><tr>
+            <th>Who</th>
+            <th class="num">Net now</th>
+            <th class="num">Last report</th>
+            <th class="num">Week</th>
+          </tr></thead>
+          <tbody data-draw="legs-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="fx-sec" id="events">
+    <h2>Economic Calendar</h2>
+    <p class="fx-cap">The next events that can move these pairs, in your local time. Always check the time again on the day.</p>
+    <div class="fx-tablewrap">
+      <table class="fx-table fx-cal">
+        <thead><tr><th>When</th><th>For</th><th>Event</th><th class="num">Forecast</th><th class="num">Previous</th></tr></thead>
+        <tbody data-draw="events-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+<section class="st-band" id="how"><div class="fx-wrap">
+<h2>How the bias is worked out</h2>
+<p>Each source adds points for bullish or bearish. A pair is called bullish or bearish when at least two sources agree and one side leads by at least half of all the points on offer. Otherwise it reads Neutral or Mixed. If a source has no figures, its points are left out, and if the fund report is over 14 days old no bias is shown.</p>
+<div class="st-cols"><div><h3>What each source can add</h3><div class="st-w"><div><span>Analyst views</span><b>2 points</b></div><i style="width:100%"></i><small>Counts 1 instead of 2 when fewer than half of the analysts agree.</small></div><div class="st-w"><div><span>Asset managers</span><b>2 points</b></div><i style="width:100%"></i><small>They usually hold a side for longer. Past prices did not support the extra weight.</small></div><div class="st-w"><div><span>Hedge funds</span><b>1 point</b></div><i style="width:50%"></i></div><div class="st-w"><div><span>Retail traders</span><b>1 point</b></div><i style="width:50%"></i><small>Counted the opposite way, and only when at least 60% are on one side and the reading is under about two days old.</small></div><div class="st-w"><div><span>Turnaround trigger</span><b>1 point</b></div><i style="width:50%"></i><small>Added only when all three of its steps line up.</small></div></div>
+<div><h3>Where the figures come from</h3><ul class="st-src"><li><b>Analyst views</b><span>Published forecasts from named sites. Each one is listed with its date and a link under Pair detail. These are other people’s opinions.</span><em data-updated="calls"></em></li><li><b>Fund positions</b><span>Commitments of Traders reports from the US regulator, the CFTC. They describe positions held days earlier, never live ones.</span><em data-updated="positions"></em></li><li><b>Retail sentiment</b><span>Average across several brokers, published by <a href="https://fxssi.com/tools/current-ratio" target="_blank" rel="noopener">FXSSI</a>.</span><em data-updated="sentiment"></em></li><li><b>Economic calendar</b><span>Scheduled releases from public calendars and official sources. Times can change, so check again on the day.</span><em data-updated="events"></em></li></ul></div></div>
+<div class="st-cols"><div><h3>What it can’t tell you</h3><p>Tested on about two years of past prices, the fund signals were right only about half the time. The full bias has not been tested yet, because its history is still being collected. It is context, not a trade instruction.</p></div></div>
+</div></section>
+<section class="st-phone" id="phone">
+<h2>Add IDOTAL to your phone</h2>
+<p>It opens from your home screen like an app. There is nothing to download from an app store and no account to create.</p>
+<div class="st-how">
+<div class="st-icon"><img src="icons/icon-192.png" alt="The IDOTAL app icon" width="96" height="96"><b>IDOTAL</b></div>
+<div><h3>iPhone or iPad</h3><ol><li>Open this website in Safari.</li><li>Tap Share, the square with an arrow. On newer iPhones it may be inside the ••• menu.</li><li>Tap Add to Home Screen, then Add.</li></ol></div>
+<div><h3>Android</h3><ol><li>Open this website in Chrome.</li><li>Tap the ⋮ menu at the top right.</li><li>Tap Add to Home screen or Install app, then confirm.</li></ol></div>
+</div></section>
+<footer class="st-foot"><div class="fx-wrap">
+<svg xmlns="http://www.w3.org/2000/svg" class="fx-logo" viewBox="48 34 756 166" role="img" aria-label="IDOTAL, Forex Market Intelligence">
+<g transform="translate(20,28) scale(0.98)">
+<path d="M47 27 H119 C167 27 198 56 198 95 C198 134 167 163 119 163 H47" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#22C55E"><rect x="75" y="104" width="19" height="35" rx="3"/><rect x="109" y="80" width="19" height="59" rx="3"/><rect x="143" y="55" width="19" height="84" rx="3"/></g>
+<path d="M62 145 C91 140 119 117 160 82" fill="none" stroke="#00D4B3" stroke-width="13" stroke-linecap="round"/><path d="M143 75 L177 68 L169 103 Z" fill="#00D4B3"/>
+</g>
+<text x="265" y="131" font-family="Montserrat, Inter, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-3"><tspan fill="#FFFFFF">IDO</tspan><tspan fill="#00D4B3">TAL</tspan></text>
+<text x="270" y="184" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="5" fill="#C7D5E5">FOREX MARKET INTELLIGENCE</text>
+</svg>
+<p>IDOTAL provides market information and analytical context for educational and decision-support purposes. It is not investment advice, a recommendation to trade or a guarantee of future market performance. Trading involves risk, and users are responsible for their own decisions.</p>
+<p>IDOTAL is independent and is not endorsed by the publishers and organisations it cites.</p>
+<p>© 2026 IDOTAL</p>
+</div></footer>
+<noscript>This page needs JavaScript. On iPhone, turn it on in Settings, Safari, Advanced.</noscript>
+<script src="d3-lite.js"></script>
+<script src="app.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

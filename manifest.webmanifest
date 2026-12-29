@@ -1,0 +1,28 @@
+{
+ "name": "IDOTAL Forex Market Intelligence",
+ "short_name": "IDOTAL",
+ "description": "Analyst views, institutional positioning, retail sentiment and economic news, brought together for clearer market context.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0B1E3A",
+ "theme_color": "#0B1E3A",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
