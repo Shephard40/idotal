@@ -243,3 +243,6 @@ body { font-family: Inter, Arial, sans-serif; }
   .st-band h2, .st-phone h2 { font-size: 34px; }
 }
 .st-hero-btns { margin: 16px 0 0; } .st-hero-btns .st-btn:first-child { margin-left: 0; }
+.st-note { margin: 14px 0 4px; padding: 10px 14px; border: 1px solid var(--gold); border-radius: 10px; font-size: 15px; line-height: 1.45; color: #F3F7FB; }
+.st-note b { color: var(--gold); } .st-foot b { color: #F3F7FB; }
+@media (min-width: 760px) { .st-note { display: inline-block; } }
