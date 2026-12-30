@@ -57,8 +57,14 @@ window.dash = (() => {
       if (!--left) all();
     }));
   };
+  /* Reads one data file again and redraws only the named parts. */
+  const reload = (id, names) => get('data/' + id + '.csv', (t) => {
+    let rows = null;
+    if (t) try { rows = parse(t); } catch (e) { rows = null; }
+    if (rows && rows.length) { sources[id] = { status: 'ok', data: rows }; memo = {}; names.forEach(run); }
+  });
   return {
-    data, load, all, updated: null,
+    data, load, reload, all, updated: null,
     calc: (id, c) => { calcs[id] = c; },
     draw: (name, fn) => { if (fn) draws[name] = fn; else run(name); }
   };
@@ -670,31 +676,81 @@ dash.draw('timing-body', (tb) => {
     tb.append(tr);
   });
 });
+/* Counts down to the second: 2d 04:10:09, then 04:10:09. */
+window.fxClock = (ms) => {
+  const n = Math.max(0, Math.ceil(ms / 1000)), two = (x) => (x < 10 ? '0' : '') + x, d = Math.floor(n / 86400);
+  return (d ? d + 'd ' : '') + two(Math.floor(n / 3600) % 24) + ':' + two(Math.floor(n / 60) % 60) + ':' + two(n % 60);
+};
+/* A release has figures if any are listed. Speeches, minutes and holidays have none. */
+window.fxHasFigures = (r) => !!(r.actual || r.forecast || r.previous);
+window.fxAwaiting = (r, now) => r.timed && now >= r.t && !r.actual && window.fxHasFigures(r);
+/* Compares two figures only when both are single numbers in the same unit. */
+window.fxVersus = (r) => {
+  const read = (x) => { const m = /^([-+]?[\d.,]+)\s*([a-z%]*)$/i.exec((x || '').replace('−', '-').trim()); return m ? { n: Number(m[1].replace(/,/g, '')), u: m[2] } : null; };
+  const a = read(r.actual), f = read(r.forecast);
+  if (!a || !f || a.u !== f.u || isNaN(a.n) || isNaN(f.n)) return '';
+  return a.n > f.n ? 'above forecast' : a.n < f.n ? 'below forecast' : 'as forecast';
+};
+window.fxWhen = (r) => new Intl.DateTimeFormat('en-GB', Object.assign({ weekday: 'short', day: 'numeric', month: 'short' }, r.timed ? { hour: '2-digit', minute: '2-digit' } : { timeZone: 'UTC' })).format(new Date(r.t));
+window.fxTick = () => { const now = Date.now(); Array.prototype.forEach.call(document.querySelectorAll('[data-until]'), (el) => { el.textContent = window.fxClock(Number(el.getAttribute('data-until')) - now); }); };
+
+dash.draw('events-next', (el) => {
+  el.replaceChildren();
+  const now = Date.now(), next = window.fxEvents().filter((x) => x.timed && x.t > now), first = next[0];
+  el.hidden = !first;
+  if (!first) return;
+  const add = (tag, cls, text) => { const x = document.createElement(tag); x.className = cls; x.textContent = text; el.append(x); return x; };
+  add('span', 'fx-sub', 'Next release');
+  add('div', 'fx-count', '').setAttribute('data-until', first.t);
+  next.filter((x) => x.t === first.t).forEach((r) => {
+    add('b', 'fx-nextname', r.currency + ': ' + r.event);
+    add('span', 'fx-sub', [window.fxWhen(r), r.impact + ' impact', r.forecast && 'forecast ' + r.forecast, r.previous && 'previous ' + r.previous].filter(Boolean).join(', '));
+  });
+  window.fxTick();
+});
 dash.draw('events-body', (tb) => {
   const e = dash.data('events');
   tb.replaceChildren();
-  const msg = (x) => { const tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = 5; td.textContent = x; tr.append(td); tb.append(tr); };
+  const msg = (x) => { const tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = 6; td.textContent = x; tr.append(td); tb.append(tr); };
   if (e.status !== 'ok') return msg(e.status === 'loading' ? 'Loading…' : 'Couldn’t load the calendar.');
-  const now = Date.now(), rows = window.fxEvents().filter((x) => (x.timed ? x.t + 1800000 : x.t + 86400000) > now).slice(0, 14);
+  /* Releases stay for three days with their result, then drop off. */
+  const now = Date.now(), all = window.fxEvents(), over = (x) => (x.timed ? x.t : x.t + 86400000) <= now;
+  const past = all.filter((x) => x.timed && over(x) && now - x.t < 3 * 86400000).slice(-10), rows = past.concat(all.filter((x) => !over(x)).slice(0, 20));
   if (!rows.length) return msg('No upcoming events are listed, so the calendar needs updating.');
-  const day = { weekday: 'short', day: 'numeric', month: 'short' };
   rows.forEach((r) => {
-    const tr = document.createElement('tr'); tr.dataset.key = r.id;
-    const when = new Intl.DateTimeFormat('en-GB', Object.assign({}, day, r.timed ? { hour: '2-digit', minute: '2-digit' } : { timeZone: 'UTC' })).format(new Date(r.t));
-    [[when, 'nowrap'], [r.currency === 'ALL' ? 'All' : r.currency, ''], [null, ''], [r.forecast || '—', 'num'], [r.previous || '—', 'num']].forEach(([x, k]) => {
-      const td = document.createElement('td'); td.className = k;
-      if (x !== null) td.textContent = x;
-      else {
-        if (/^https:\/\//.test(r.url || '')) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.style.color = 'inherit'; a.textContent = r.event; td.append(a); } else td.textContent = r.event;
-        const s = document.createElement('span'); s.className = 'fx-sub'; s.textContent = r.impact === 'Holiday' ? 'Holiday' : r.impact + ' impact'; td.append(s);
-      }
-      tr.append(td);
-    });
+    const tr = document.createElement('tr'), done = over(r), figures = window.fxHasFigures(r); tr.dataset.key = r.id;
+    tr.className = (done ? 'is-done' : '') + (figures ? '' : ' no-figures');
+    const cell = (text, cls, label) => { const td = document.createElement('td'); td.className = cls || ''; td.textContent = text; if (label) td.setAttribute('data-label', label); tr.append(td); return td; };
+    const sub = (td, text) => { const s = document.createElement('span'); s.className = 'fx-sub'; s.textContent = text; td.append(s); return s; };
+    const when = cell(window.fxWhen(r), 'nowrap');
+    if (done) sub(when, 'Released');
+    else if (r.timed) { const c = sub(when, ''); c.className = 'fx-sub fx-left'; c.setAttribute('data-until', r.t); }
+    else sub(when, now >= r.t ? 'Today' : 'No fixed time');
+    cell(r.currency === 'ALL' ? 'All' : r.currency);
+    const ev = cell('');
+    if (/^https:\/\//.test(r.url || '')) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.style.color = 'inherit'; a.textContent = r.event; ev.append(a); } else ev.textContent = r.event;
+    sub(ev, r.impact === 'Holiday' ? 'Holiday' : r.impact + ' impact');
+    const act = cell(r.actual || (window.fxAwaiting(r, now) ? 'Awaiting' : '—'), 'num' + (r.actual ? ' fx-actual' : ''), 'Actual'), vs = window.fxVersus(r);
+    if (vs) sub(act, vs);
+    cell(r.forecast || '—', 'num', 'Forecast'); cell(r.previous || '—', 'num', 'Previous');
     tb.append(tr);
   });
+  window.fxTick();
 });
+/* Ticks every second. When a release time passes it redraws, then looks for the result every five minutes for three hours. */
+{
+  const parts = ['timing-body', 'events-next', 'events-body', 'hero-next']; let last = Date.now(), asked = Date.now();
+  clearInterval(window.fxSecond);
+  window.fxSecond = setInterval(() => {
+    if (document.hidden) return;
+    const now = Date.now(), all = window.fxEvents();
+    if (all.some((x) => x.t > last && x.t <= now)) parts.forEach((n) => dash.draw(n)); else window.fxTick();
+    last = now;
+    if (now - asked > 300000 && all.some((x) => window.fxAwaiting(x, now) && now - x.t < 3 * 3600000)) { asked = now; dash.reload('events', parts); }
+  }, 1000);
+}
 clearInterval(window.fxTimer);
-window.fxTimer = setInterval(() => ['now-line', 'sessions', 'timing-body', 'events-body'].forEach((n) => dash.draw(n)), 60000);
+window.fxTimer = setInterval(() => ['now-line', 'sessions', 'timing-body', 'events-next', 'events-body', 'hero-next'].forEach((n) => dash.draw(n)), 60000);
 
 /* Bias labels as the brand guide words them. */
 window.fxLabel = (r) => (r.side > 0 ? 'Bullish' : r.side < 0 ? 'Bearish' : !r.on_offer ? 'Not enough data' : /none$/.test(r.agree) || /none$/.test(r.against) ? 'Neutral' : 'Mixed');
@@ -740,7 +796,8 @@ dash.draw('hero-next', (el) => {
   const e = p && window.fxEvents().find((x) => x.impact === 'High' && p.pair.split('/').includes(x.currency) && (x.timed ? x.t : x.t + 86400000) > now);
   if (!e) { el.textContent = 'No major event is listed for this pair.'; return; }
   const b = document.createElement('b'); b.textContent = 'Next: ';
-  el.append(b, e.event + (now >= e.t ? ', today' : ', in ' + window.fxSpan(e.t - now)));
+  el.append(b, e.event + (e.timed ? ', in ' : now >= e.t ? ', today' : ', in ' + window.fxSpan(e.t - now)));
+  if (e.timed) { const c = document.createElement('span'); c.className = 'fx-left'; c.setAttribute('data-until', e.t); el.append(c); window.fxTick(); }
 });
 
 /* How fresh the figures are. Each date is written when that file is replaced. */
