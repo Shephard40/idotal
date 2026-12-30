@@ -202,10 +202,11 @@
 
   <section class="fx-sec" id="events">
     <h2>Economic Calendar</h2>
-    <p class="fx-cap">The next events that can move these pairs, in your local time. Always check the time again on the day.</p>
+    <p class="fx-cap">A live countdown to the events that can move these pairs, in your local time. Results are added by weekday refreshes after each release, not the instant they come out. Always check the time again on the day.</p>
+    <div class="fx-nextcard" data-draw="events-next" hidden></div>
     <div class="fx-tablewrap">
       <table class="fx-table fx-cal">
-        <thead><tr><th>When</th><th>For</th><th>Event</th><th class="num">Forecast</th><th class="num">Previous</th></tr></thead>
+        <thead><tr><th>When</th><th>For</th><th>Event</th><th class="num">Actual</th><th class="num">Forecast</th><th class="num">Previous</th></tr></thead>
         <tbody data-draw="events-body"></tbody>
       </table>
     </div>
