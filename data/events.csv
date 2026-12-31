@@ -11,7 +11,7 @@ id,when_utc,currency,event,impact,actual,forecast,previous,url
 2026-12-28-GBP-9,2026-12-28,GBP,UK bank holiday: thin trading,Holiday,,,,https://www.forexfactory.com/calendar?week=dec27.2026
 2026-12-30-USD-us-chicago-business-survey-pmi,2026-12-30T14:45Z,USD,US Chicago business survey (PMI),Medium,53.9,56.6,57.4,https://www.newsquawk.com/headlines/us-chicago-pmi-dec-539-vs-exp-566-prev-574
 2026-12-30-USD-10,2026-12-30T19:00Z,USD,Fed meeting minutes,High,,,,https://www.forexfactory.com/calendar?week=dec27.2026
-2026-12-31-USD-us-jobless-claims,2026-12-31T13:30Z,USD,"US jobless claims, weekly",Medium,,185K,181K,https://finviz.com/calendar/economic?dateFrom=2026-12-28
+2026-12-31-USD-us-jobless-claims,2026-12-31T13:30Z,USD,"US jobless claims, weekly",Medium,188K,185K,181K,https://tradingeconomics.com/united-states/jobless-claims
 2027-01-01-ALL-11,2027-01-01,ALL,New Year’s Day: markets closed or barely trading,Holiday,,,,https://www.forexfactory.com/calendar?week=dec27.2026
 2027-01-04-NZD-new-zealand-bank-holiday,2027-01-04,NZD,New Zealand bank holiday: thin trading,Holiday,,,,https://equalsmoney.com/economic-calendar/january
 2027-01-04-EUR-eurozone-manufacturing-survey-final,2027-01-04T09:00Z,EUR,"Eurozone manufacturing survey (PMI), final",Medium,,52.1,52.1,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
