@@ -1,25 +1,67 @@
-id,when_utc,currency,event,impact,forecast,previous,url
-2026-12-22-AUD-0,2026-12-22T00:30Z,AUD,Reserve Bank of Australia minutes,Medium,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
-2026-12-22-GBP-1,2026-12-22T07:00Z,GBP,"UK GDP, Q3 final",High,,0.7%,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
-2026-12-22-USD-2,2026-12-22T15:00Z,USD,US consumer confidence,Medium,101.6,103.3,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-23-USD-3,2026-12-23T13:30Z,USD,"US core PCE inflation, monthly",High,0.2%,0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-23-USD-4,2026-12-23T13:30Z,USD,"US GDP, Q3 final",High,4.3%,4.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-23-CAD-5,2026-12-23T13:30Z,CAD,"Canada GDP, monthly",High,0.2%,-0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-24-JPY-6,2026-12-24T01:05Z,JPY,Bank of Japan Governor Ueda speaks,High,,,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-24-JPY-7,2026-12-24T23:30Z,JPY,Tokyo core CPI inflation,Medium,3.2%,2.9%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
-2026-12-25-ALL-8,2026-12-25,ALL,Christmas Day: markets closed or barely trading,Holiday,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
-2026-12-28-GBP-9,2026-12-28,GBP,UK bank holiday: thin trading,Holiday,,,https://www.forexfactory.com/calendar?week=dec27.2026
-2026-12-30-USD-10,2026-12-30T19:00Z,USD,Fed meeting minutes,High,,,https://www.forexfactory.com/calendar?week=dec27.2026
-2027-01-01-ALL-11,2027-01-01,ALL,New Year’s Day: markets closed or barely trading,Holiday,,,https://www.forexfactory.com/calendar?week=dec27.2026
-2027-01-05-USD-12,2027-01-05T15:00Z,USD,US job openings,Medium,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
-2027-01-08-USD-13,2027-01-08T13:30Z,USD,US jobs report,High,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
-2027-01-13-USD-14,2027-01-13T13:30Z,USD,US CPI inflation,High,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
-2027-01-14-USD-15,2027-01-14T13:30Z,USD,US producer prices,Medium,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
-2027-01-20-GBP-16,2027-01-20T07:00Z,GBP,UK CPI inflation,High,,,https://forexfundamentals.com/economic-calendar/uk-cpi/2027-01-20
-2027-01-22-JPY-17,2027-01-22,JPY,"Bank of Japan rate decision, no fixed time (early morning UK)",High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-01-27-CAD-18,2027-01-27T14:45Z,CAD,Bank of Canada rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-01-27-USD-19,2027-01-27T19:00Z,USD,Fed rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-02-04-GBP-20,2027-02-04T12:00Z,GBP,Bank of England rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-02-04-EUR-21,2027-02-04T13:15Z,EUR,ECB rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-02-09-AUD-22,2027-02-09T03:30Z,AUD,Reserve Bank of Australia rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
-2027-02-10-NZD-23,2027-02-10T01:00Z,NZD,Reserve Bank of New Zealand rate decision,High,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+id,when_utc,currency,event,impact,actual,forecast,previous,url
+2026-12-22-AUD-0,2026-12-22T00:30Z,AUD,Reserve Bank of Australia minutes,Medium,,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-22-GBP-1,2026-12-22T07:00Z,GBP,"UK GDP, Q3 final",High,,,0.7%,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-22-USD-2,2026-12-22T15:00Z,USD,US consumer confidence,Medium,,101.6,103.3,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-USD-3,2026-12-23T13:30Z,USD,"US core PCE inflation, monthly",High,,0.2%,0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-USD-4,2026-12-23T13:30Z,USD,"US GDP, Q3 final",High,,4.3%,4.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-23-CAD-5,2026-12-23T13:30Z,CAD,"Canada GDP, monthly",High,,0.2%,-0.3%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-24-JPY-6,2026-12-24T01:05Z,JPY,Bank of Japan Governor Ueda speaks,High,,,,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-24-JPY-7,2026-12-24T23:30Z,JPY,Tokyo core CPI inflation,Medium,,3.2%,2.9%,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-25-ALL-8,2026-12-25,ALL,Christmas Day: markets closed or barely trading,Holiday,,,,https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+2026-12-28-GBP-9,2026-12-28,GBP,UK bank holiday: thin trading,Holiday,,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2026-12-30-USD-us-chicago-business-survey-pmi,2026-12-30T14:45Z,USD,US Chicago business survey (PMI),Medium,53.9,56.6,57.4,https://www.newsquawk.com/headlines/us-chicago-pmi-dec-539-vs-exp-566-prev-574
+2026-12-30-USD-10,2026-12-30T19:00Z,USD,Fed meeting minutes,High,,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2026-12-31-USD-us-jobless-claims,2026-12-31T13:30Z,USD,"US jobless claims, weekly",Medium,,185K,181K,https://finviz.com/calendar/economic?dateFrom=2026-12-28
+2027-01-01-ALL-11,2027-01-01,ALL,New Year’s Day: markets closed or barely trading,Holiday,,,,https://www.forexfactory.com/calendar?week=dec27.2026
+2027-01-04-NZD-new-zealand-bank-holiday,2027-01-04,NZD,New Zealand bank holiday: thin trading,Holiday,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-04-EUR-eurozone-manufacturing-survey-final,2027-01-04T09:00Z,EUR,"Eurozone manufacturing survey (PMI), final",Medium,,52.1,52.1,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-04-GBP-uk-manufacturing-survey-final,2027-01-04T09:30Z,GBP,"UK manufacturing survey (PMI), final",Medium,,,51.5,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-05-CHF-swiss-cpi-inflation,2027-01-05T07:30Z,CHF,Swiss CPI inflation,High,,1.3%,1.4%,https://tradingeconomics.com/switzerland/inflation-cpi
+2027-01-05-EUR-germany-cpi-inflation-first-estimate,2027-01-05T13:00Z,EUR,"Germany CPI inflation (EU measure), first estimate",Medium,,2.9%,2.7%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-05-USD-12,2027-01-05T15:00Z,USD,US job openings,Medium,,7.75M,7.739M,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-05-USD-us-manufacturing-survey-ism,2027-01-05T15:00Z,USD,US manufacturing survey (ISM),High,,55.0,55.4,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-06-AUD-australia-cpi-inflation,2027-01-06T00:30Z,AUD,Australia CPI inflation,High,,4.5%,4.9%,https://tradingeconomics.com/australia/inflation-cpi
+2027-01-06-AUD-australia-trimmed-mean-inflation,2027-01-06T00:30Z,AUD,Australia core inflation (trimmed mean),High,,,3.8%,https://tradingeconomics.com/australia/core-inflation-rate
+2027-01-06-EUR-eurozone-services-survey-final,2027-01-06T09:00Z,EUR,"Eurozone services survey (PMI), final",Medium,,,50.9,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-06-GBP-uk-services-survey-final,2027-01-06T09:30Z,GBP,"UK services survey (PMI), final",Medium,,,50.5,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-06-EUR-eurozone-cpi-inflation,2027-01-06T10:00Z,EUR,"Eurozone CPI inflation, first estimate",High,,3.7%,3.7%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-06-EUR-eurozone-core-cpi-inflation,2027-01-06T10:00Z,EUR,"Eurozone core CPI inflation, first estimate",High,,2.4%,2.4%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-06-USD-us-private-jobs-adp,2027-01-06T13:15Z,USD,US private jobs (ADP),Medium,,40K,76K,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-06-JPY-japan-average-wages,2027-01-06T23:30Z,JPY,"Japan average wages, yearly",Medium,,,3.5%,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-07-CHF-swiss-national-bank-minutes,2027-01-07T08:30Z,CHF,Swiss National Bank meeting summary,Medium,,,,https://www.snb.ch/en/ifor/media/id/media_events
+2027-01-07-GBP-uk-construction-survey,2027-01-07T09:30Z,GBP,UK construction survey (PMI),Medium,,,43.0,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-07-EUR-eurozone-unemployment-rate,2027-01-07T10:00Z,EUR,Eurozone unemployment rate,Medium,,6.6%,6.6%,https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm
+2027-01-07-USD-us-jobless-claims,2027-01-07T13:30Z,USD,"US jobless claims, weekly",Medium,,,,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-07-USD-us-trade-balance,2027-01-07T13:30Z,USD,US trade balance,Medium,,-118.4B,-120.3B,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-07-CAD-canada-trade-balance,2027-01-07T13:30Z,CAD,Canada trade balance,Medium,,,4.5B,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-07-USD-us-services-survey-ism,2027-01-07T15:00Z,USD,US services survey (ISM),High,,55.3,55.8,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-07-CAD-canada-ivey-business-survey,2027-01-07T15:00Z,CAD,Canada business survey (Ivey PMI),Medium,,,55.8,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-07-JPY-japan-household-spending,2027-01-07T23:30Z,JPY,"Japan household spending, yearly",Medium,,,-1.4%,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-08-EUR-germany-factory-orders,2027-01-08T07:00Z,EUR,"Germany factory orders, monthly",Medium,,2.0%,-3.1%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-EUR-eurozone-retail-sales,2027-01-08T10:00Z,EUR,"Eurozone retail sales, monthly",Medium,,0.2%,0.4%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-USD-13,2027-01-08T13:30Z,USD,US jobs report: nonfarm payrolls,High,,70K,-6K,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-USD-us-unemployment-rate,2027-01-08T13:30Z,USD,US unemployment rate,High,,4.1%,4.0%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-CAD-canada-jobs-report-employment-change,2027-01-08T13:30Z,CAD,Canada jobs report: employment change,High,,,24K,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-USD-us-average-hourly-earnings,2027-01-08T13:30Z,USD,"US average hourly earnings, yearly",High,,3.1%,3.0%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027
+2027-01-08-CAD-canada-unemployment-rate,2027-01-08T13:30Z,CAD,Canada unemployment rate,High,,,6.4%,https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm
+2027-01-08-USD-us-consumer-sentiment-michigan,2027-01-08T15:00Z,USD,"US consumer sentiment (University of Michigan), first estimate",Medium,,,56.4,https://www.forexfactory.com/calendar?month=jan.2027
+2027-01-11-JPY-japan-bank-holiday,2027-01-11,JPY,Japan bank holiday: thin trading,Holiday,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-11-AUD-australia-goods-trade-balance,2027-01-11T00:30Z,AUD,Australia goods trade balance,Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-11-EUR-germany-industrial-production,2027-01-11T07:00Z,EUR,"Germany industrial production, monthly",Medium,,,-2.8%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc
+2027-01-12-GBP-uk-retail-sales-brc,2027-01-12T00:01Z,GBP,"UK retail sales (BRC), yearly",Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-12-AUD-australia-household-spending,2027-01-12T00:30Z,AUD,"Australia household spending, monthly",Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-12-USD-us-existing-home-sales,2027-01-12T15:00Z,USD,"US existing home sales, monthly change",Medium,,,-6.2%,https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc
+2027-01-13-USD-14,2027-01-13T13:30Z,USD,US CPI inflation,High,,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-13-USD-us-core-cpi-inflation,2027-01-13T13:30Z,USD,"US core CPI inflation, yearly",High,,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-14-EUR-eurozone-industrial-production,2027-01-14T10:00Z,EUR,"Eurozone industrial production, monthly",Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-14-EUR-ecb-minutes,2027-01-14T12:30Z,EUR,European Central Bank meeting minutes,Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-14-USD-15,2027-01-14T13:30Z,USD,US producer prices,Medium,,,,https://www.bls.gov/schedule/2027/01_sched_list.htm
+2027-01-14-USD-us-jobless-claims,2027-01-14T13:30Z,USD,"US jobless claims, weekly",Medium,,,,https://equalsmoney.com/economic-calendar/january
+2027-01-20-GBP-16,2027-01-20T07:00Z,GBP,UK CPI inflation,High,,,,https://forexfundamentals.com/economic-calendar/uk-cpi/2027-01-20
+2027-01-22-JPY-17,2027-01-22,JPY,"Bank of Japan rate decision, no fixed time (early morning UK)",High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-01-27-CAD-18,2027-01-27T14:45Z,CAD,Bank of Canada rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-01-27-USD-19,2027-01-27T19:00Z,USD,Fed rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-04-GBP-20,2027-02-04T12:00Z,GBP,Bank of England rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-04-EUR-21,2027-02-04T13:15Z,EUR,ECB rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-09-AUD-22,2027-02-09T03:30Z,AUD,Reserve Bank of Australia rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
+2027-02-10-NZD-23,2027-02-10T01:00Z,NZD,Reserve Bank of New Zealand rate decision,High,,,,https://www.macrosetup.com/central-bank-meeting-dates-2027
